@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset-min.css" />
+    <link rel="stylesheet" href="css/main.css" />
+    <title>Профиль пациента</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__wrapper">
+          <div class="header__logo">
+            <div class="header__logo-img">
+              <img
+                src="images/img-logo.jpg"
+                alt="photo"
+                width="100"
+                height="100"
+                loading="lazy"
+              />
+            </div>
+            <h2 class="header__logo-name">Профиль пациента</h2>
+          </div>
+          <ul class="header__list">
+            <li class="header__list-item">
+              <a href="#spec" class="header__list-link">Специфика</a>
+            </li>
+            <li class="header__list-item">
+              <a href="#interaction" class="header__list-link">Взаимодействие</a>
+            </li>
+            <li class="header__list-item">
+              <a href="#contacts" class="header__list-link">Контакты</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero-section section">
+        <div class="container">
+          <div class="hero__wrapper">
+            <h1 class="hero__title">Василий Пупкин</h1>
+            <p class="hero__age">47 лет</p>
+            <p class="hero__diagnosis">Установленные расстройства</p>
+            <div class="hero__diagnoses">
+              <div class="hero__diagnoses-one">
+                <h3 class="hero__diagnoses-title">
+                  Шизоаффективное расстройство, депрессивный тип<br />
+                  <span>F25.1</span>
+                </h3>
+                <div class="hero__diagnoses-descr descr-one">
+                  <h4 class="hero__diagnosis-title">
+                    Ключевые характеристики:
+                  </h4>
+                  <p>
+                    Сочетание симптомов шизофрении (возможны бред, галлюцинации)
+                    и аффективного расстройства.
+                  </p>
+                  <p>
+                    Доминирующий аффект в данный период: депрессивный (это
+                    ключевое!).
+                  </p>
+                  <p>Сниженное настроение, упадок сил, ангедония.</p>
+                  <p>Возможны периодические обострения.</p>
+                </div>
+              </div>
+              <div class="hero__diagnoses-two">
+                <h3 class="hero__diagnoses-title">
+                  Синдром Аспергера<br />
+                  <span>F84.5</span>
+                </h3>
+                <div class="hero__diagnoses-descr">
+                  <h4 class="hero__diagnosis-title">
+                    Ключевые характеристики:
+                  </h4>
+                  <p>Качественные нарушения социального взаимодействия.</p>
+                  <p>Стереотипные модели поведения, интересов, деятельности.</p>
+                  <p>
+                    Высокофункциональное расстройство. Без задержки
+                    интеллектуального и речевого развития.
+                  </p>
+                  <p>
+                    Сложности с невербальной коммуникацией, пониманием метафор,
+                    социальных контекстов.
+                  </p>
+                  <p>Возможна сенсорная чувствительность.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+     <section class="spec-section section" id="spec">
+        <div class="container">
+          <div class="spec__wrapper">
+            <h3 class="spec__title">Специфика необходимой помощи</h3>
+            <h4 class="spec__subtitle">
+              Фокус помощи / Рекомендации по поддержке
+            </h4>
+            <div class="spec__cards">
+              <div class="spec__card">
+                <h5 class="spec__card-title">F25.1</h5>
+                <p class="spec__card-subtitle">
+                  1: Психофармакологическая терапия <br>
+                  <span>&#9203;</span>
+                </p>
+                <p class="spec__card-text">
+                  Подбор и контроль нейролептиков, нормотимиков,
+                  антидепрессантов.
+                </p>
+                <p class="spec__card-text">Важность регулярного приема.</p>
+                <p class="spec__card-text">Мониторинг побочных эффектов.</p>
+                <img
+                  src="images/arrow-down.png"
+                  alt="стрелка вниз"
+                  class="spec__card-img"
+                  width="60px"
+                />
+                <p class="spec__card-subtitle">
+                  2: Психотерапия (интегративная для обоих диагнозов)<br>
+                  <span>&#128101;</span>
+                </p>
+                <p class="spec__card-text">
+                  КПТ (Когнитивно-поведенческая терапия): Для работы с
+                  негативными когнитивными схемами при депрессии и социальными
+                  тревогами.
+                </p>
+                <p class="spec__card-text">
+                  Подходы, учитывающие особенности РАС: Структурированность,
+                  ясность, конкретность. Социально-коммуникативные тренинги.
+                </p>
+                <p class="spec__card-text">Поддержка в принятии диагноза.</p>
+              </div>
+              <div class="spec__card">
+                <h5 class="spec__card-title">F84.5</h5>
+                <p class="spec__card-subtitle">
+                  3: Социальная адаптация и поддержка <br>
+                  <span>&#9200;</span>
+                </p>
+                <p class="spec__card-text">
+                  Помощь в построении распорядка дня.
+                </p>
+                <p class="spec__card-text">
+                  Развитие социальных навыков (тренинги).
+                </p>
+                <p class="spec__card-text">
+                  Профориентация с учетом сильных сторон (склонность к
+                  систематизации, внимание к деталям).
+                </p>
+                <img
+                  src="images/arrow-down.png"
+                  alt="стрелка вниз"
+                  class="spec__card-img"
+                  width="60px"
+                />
+                <p class="spec__card-subtitle">
+                  4: Кризисное планирование <br><span>&#128276;</span>
+                </p>
+                <p class="spec__card-text">
+                  Создание предсказуемой и сенсорно-безопасной среды.
+                </p>
+                <p class="spec__card-text">
+                  Четкий план действий при ухудшении депрессивной или
+                  психотической симптоматики. Контакты доверенных лиц и
+                  экстренных служб. Важно!
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+       <section class="interaction-section section" id="interaction">
+        <div class="container">
+          <div class="interaction__wrapper">
+            <h3 class="interaction__title">Важные нюансы взаимодействия</h3>
+            <h4 class="interaction__subtitle">
+              Как эффективно общаться и помогать?
+            </h4>
+            <p class="interaction__text">Говорите четко, прямо, избегайте иронии и абстрактных метафор.</p>
+            <p class="interaction__text">Уважайте личное пространство и сенсорные особенности.</p>
+            <p class="interaction__text">Предоставляйте время для обработки информации.</p>
+            <p class="interaction__text">В период депрессивной фазы (F25.1) особенно важны поддержка, терпение и поощрение мелких достижений.</p>
+            <p class="interaction__text">Поддерживайте регулярность и предсказуемость встреч, мероприятий.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer" id="contacts">
+      <div class="container">
+        <div class="footer__wrapper">
+          <div class="footer__contacts">
+            <h4 class="footer__contacts-title">Контакты</h4>
+            <ul class="footer__contacts-list">
+              <li class="footer__contacts-item">
+                <a href="tel:+79001111111" class="footer__contacts-link">
+                  <span>&#9742;</span>Телефон опекуна
+                </a>
+              </li>
+              <li class="footer__contacts-item">
+                <a href="tel:+79001111111" class="footer__contacts-link">
+                  <span>&#9742;</span>Телефон пациента
+                </a>
+              </li>
+              <li class="footer__contacts-item">
+                <a href="mailto:shadowpacient001@gmail.com" class="footer__contacts-link">
+                  <span>&#9993;</span>Элетронная почта
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__copyright">
+        <p class="footer__copyright-text">Тестовое задание</p>
+      </div>
+    </footer>
+  </body>
+</html>

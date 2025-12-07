@@ -1,0 +1,402 @@
+:root {
+  --color-primary: #3A7B6F;       /* Насыщенный, но спокойный морской зеленый (для заголовков, акцентов) */
+--color-secondary: #87A8A2;     /* Мягкий серо-зеленый (для фоновых блоков, разделителей) */
+--color-accent: #D4E8E3;        /* Очень светлый холодный аквамарин (для фона, ховеров) */
+--color-neutral-light: #F8FBF9; /* Теплый почти белый с легким зеленым оттенком (для основного фона) */
+--color-neutral-dark: #4A5C57;  /* Темный серо-зеленый (для основного текста) */
+--color-black: #000;
+
+--font-text: Mulish, Arial, sans-serif;
+--font-title: saira, Arial, sans-serif;
+--font-alt: Yantramanav, Arial, sans-serif;
+}
+
+@font-face {
+    font-family: 'Mulish'; /* Укажи желаемое имя семейства шрифта */
+    src: url('../fonts/Mulish-Regular.woff2') format('woff2'); /* Путь к файлу */
+    font-weight: 400; /* Насыщенность */
+    font-style: normal; /* Стиль (обычный/курсив) */
+    font-display: swap; /* Рекомендуемое значение для улучшения отображения */
+}
+
+@font-face {
+    font-family: 'saira'; /* То же имя семейства */
+    src: url('../fonts/saira-semibold.woff2') format('woff2'); /* Путь к файлу */
+    font-weight: 600; /* Насыщенность */
+    font-style: normal; /* Стиль (обычный/курсив) */
+    font-display: swap; /* Рекомендуемое значение */
+}
+
+@font-face {
+    font-family: 'Yantramanav'; /* Укажи желаемое имя семейства шрифта */
+    src: url('../fonts/Yantramanav-Bold.woff2') format('woff2'); /* Путь к файлу */
+    font-weight: 700; /* Насыщенность */
+    font-style: normal; /* Стиль (обычный/курсив) */
+    font-display: swap; /* Рекомендуемое значение для улучшения отображения */
+}
+
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-neutral-light);
+  color: var(--color-neutral-dark);
+  font-family: var(--font-text);
+  font-weight: 400;
+  font-size: 1rem;
+}
+
+a {
+  transition: all .4s ease;
+  -webkit-transition: all .4s ease;
+  -moz-transition: all .4s ease;
+  -ms-transition: all .4s ease;
+  -o-transition: all .4s ease;
+}
+
+.header {
+  padding: 2rem 0;
+  background-color: var(--color-accent);
+}
+
+.container {
+  max-width:  1240px;
+  padding: 0 1rem;
+  margin: 0 auto;
+}
+
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  gap: 0 1.4rem;
+}
+
+.header__logo-img {
+  overflow: hidden;
+  border-radius:  1rem;
+  -webkit-border-radius: 1px  solid var(-);
+  -moz-border-radius: 1px  solid var(-);
+  -ms-border-radius: 1px  solid var(-);
+  -o-border-radius: 1px  solid var(-);
+  filter: blur(1px);
+  -webkit-filter: blur(1px);
+  border: 1px  solid var(--color-primary);
+}
+
+.header__logo-name {
+  font-size: 2rem;
+  font-family: var(--font-alt);
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+.header__list {
+  display: flex;
+  align-items: center;
+  gap: 0 3rem;
+}
+
+.header__list-link {
+  color: var(--color-primary);
+}
+
+.header__list-link:hover {
+  color: var(--color-dark);
+}
+
+.section {
+  padding: 3rem 0;
+}
+
+.hero__wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero__title {
+  font-family: var(--font-alt);
+  font-weight: 700;
+  color: var(--color-black);
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.hero__age, .hero__diagnosis {
+  margin-bottom: 2rem;
+}
+
+.hero__diagnosis {
+  font-size: 1.2rem;
+}
+
+.hero__diagnoses {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+}
+
+.hero__diagnoses-one, .hero__diagnoses-two {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 320px;
+}
+
+.hero__diagnoses-one {
+  justify-content: space-between;
+}
+
+.descr-one p{
+  margin-bottom: .8rem;
+}
+
+.hero__diagnoses-title {
+  max-width: 25rem;
+  margin: 0 auto 2rem;
+}
+
+.hero__diagnoses-title span {
+  font-family: var(--font-alt);
+  font-weight: 700;
+  font-size: 1.2rem;
+  color: var(--color-black);
+} 
+
+.hero__diagnoses-descr {
+  max-width: 40rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.spec-section {
+  background-color: var(--color-neutral-dark);
+  color: var(--color-neutral-light);
+}
+
+.spec__wrapper, .interaction__wrapper {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+ flex-wrap: wrap;
+}
+
+.spec__title {
+  font-family: var(--font-title);
+  font-size: 1.6rem;
+  margin: 0 auto 2rem;
+}
+
+.spec__cards {
+  padding: 3rem 1rem;
+ display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.spec__card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: space-around;
+  gap: .6rem;
+  max-width: 580px;
+ min-height: 600px;
+  padding: 1rem;
+  border: 2px solid var(--color-neutral-light);
+  border-radius: 2rem;
+  -webkit-border-radius: 2rem;
+  -moz-border-radius: 2rem;
+  -ms-border-radius: 2rem;
+  -o-border-radius: 2rem;
+}
+
+.spec__card-title, .interaction__title {
+  font-size: 1rem;
+  margin-bottom: 1.6rem;
+}
+
+.spec__card-subtitle, .interaction__subtitle {
+  font-size: 1.2rem;
+  margin-bottom: .5rem;
+}
+
+.spec__card-img {
+  margin: 2rem auto;
+}
+
+.interaction-section {
+  color: var(--color-black);
+}
+
+.interaction__wrapper {
+  gap: 1.6rem;
+}
+
+.interaction__text {
+  font-size: 1.1rem;
+}
+
+.footer {
+  background-color: var(--color-black);
+  color: var(--color-neutral-light);
+}
+
+.footer__wrapper {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 2rem ;
+}
+
+.footer__contacts-title, .interaction__title {
+  font-family: var(--font-title);
+  font-size: 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.footer__contacts-list {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.footer__contacts-link {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+}
+
+.footer__contacts-link:hover {
+  color: var(--color-secondary);
+}
+
+.footer__copyright {
+  display: flex;
+  padding: 1.6rem;
+  border-top: 1px solid var(--color-accent);
+}
+
+.footer__copyright-text {
+  margin: 0 auto;
+  font-size: 1.2rem;
+  font-family: var(--font-alt);
+}
+
+@media (max-width:1230px) {
+  .spec__cards {
+  flex-direction: column;
+}
+}
+
+@media (max-width:960px) {
+  .header__logo {
+  gap: 0 1rem;
+}
+
+.header__logo-name {
+  font-size: 1.4rem;
+}
+}
+
+@media (max-width:780px) {
+  .header__list {
+  gap: 0 1rem;
+}
+.header__list-link {
+  font-size: 0.8rem;
+}
+.section {
+  padding: 2rem 0;
+}
+.hero__title {
+  margin-bottom: 0.2rem;
+}
+.hero__age, .hero__diagnosis {
+  margin-bottom: 1rem;
+}
+.footer__contacts-list {
+  justify-content: space-between;
+}
+.footer__contacts-link {
+  font-size: 0.8rem;
+  gap: 0.4rem;
+}
+}
+
+@media (max-width:660px) {
+  .header {
+  padding: 1rem 0;
+}
+  .header__wrapper {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .header__logo {
+  gap: 0 0.6rem;
+}
+  .header__logo-name {
+  font-size: 1.1rem;
+}
+.hero__title {
+  font-size: 1.4rem;
+  margin-bottom: 0.8rem;
+}
+.hero__age, .hero__diagnosis {
+  margin-bottom: 1.4rem;
+}
+.hero__diagnoses {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+}
+.hero__diagnoses-title {
+    margin-bottom: 0.8rem;
+  }
+  .interaction__wrapper {
+    gap: 1rem;
+  }
+  .footer__contacts-list {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .footer__contacts-link {
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width:450px) {
+  .hero__diagnoses-descr {
+  gap: 0.6rem;
+}
+.spec__cards {
+  padding: 1rem;
+}
+.spec__card {
+  gap: 0.4rem;
+}
+.spec__card-title {
+  margin-bottom: 0.8rem;
+}
+}
+
+@media (max-width:370px) {
+  .spec__card-subtitle {
+    font-size: 1rem;
+  }
+  .spec__card-text {
+    font-size: 0.8rem;
+  }
+}
